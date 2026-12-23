@@ -1,0 +1,17 @@
+[project]
+name = "lgpd-rag"
+version = "0.1.0"
+description = "Perguntas e respostas sobre a LGPD com RAG, citação do dispositivo legal e avaliação"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["beautifulsoup4>=4.12"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

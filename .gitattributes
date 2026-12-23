@@ -1,0 +1,3 @@
+* text=auto
+# HTML original do Planalto (cp1252): guardar byte a byte.
+data/raw/*.htm -text
